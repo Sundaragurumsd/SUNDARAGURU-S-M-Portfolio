@@ -1,0 +1,6 @@
+{
+  "name": "Sundaraguru S M — Online Resume",
+  "description": "ATS-friendly online resume for Sundaraguru S M, CCNA-certified L1 Network Engineer, NOC Operations, and Cybersecurity specialist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
